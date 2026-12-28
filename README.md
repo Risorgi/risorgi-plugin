@@ -72,11 +72,12 @@ Hermes asks before it uses one of Risorgi's tools. Choose Always for the ones yo
 
 You sign in on Risorgi's own page. The assistant never sees your password.
 
-- **Always:** search and read your library, and the libraries of your teams that let AI apps in.
+- **Always:** search and read your library, and those of your teams that this app may use.
 - **While its switch is on:** save by itself what will matter later, which can include personal things, and tell you; organize
   (which includes editing a note); and move things to the Trash, where you can put them back for 30 days. The three switches
-  are yours, in Risorgi under Integrations › AI permissions. The page where you press Allow shows which are on; for a new
-  account, all three are.
+  are yours, in Risorgi under Integrations › AI permissions, and in a team's library its admins have a say. The page where you
+  press Allow shows which are on; for a new account, all three are.
+- **In a team:** everyone in it reads its library, so the assistant is told to keep what is about you alone in your own.
 - **Never:** delete an item for good, or change your account, your plan or your sign-in.
 
 When an assistant rewrites a note, Risorgi keeps the words it replaced for 30 days, and you can put them back.
@@ -97,7 +98,7 @@ What Risorgi keeps, and for how long, is in its [Privacy Policy](https://www.ris
 
 ## For developers
 
-How each app connects, and what it may do, is in the [docs](https://www.risorgi.com/docs#connect).
+Every tool, what it takes and what it answers, is in the [reference](https://www.risorgi.com/docs/ai-apps).
 
 The package follows the open [Agent Plugins](https://agent-plugins.org) format (`plugin.json`, `mcp.json`, `skills/`). The
 folders that begin with a dot hold the same facts in the form some apps want them.

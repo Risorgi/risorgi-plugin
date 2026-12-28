@@ -17,9 +17,10 @@ The user wants the memory you have of them to work in all their AI apps.
 3. `search` for each subject and skip what is there already.
 4. Show the names of what you mean to save, in short groups, say what you leave out, and ask. Asking for this is not yet a
    yes to the list: save without showing it only if the user said to go ahead without checking.
-5. Save one note for each thing with `add_item`: its name on the first line, an empty line, then one to four sentences
-   that make sense by themselves, with real dates. Give each one to three tags.
+5. Save one note for each thing with `add_item`, in the user's own library (`library: "personal"`) unless they name another,
+   since it is about them. Its name goes on the first line, then an empty line, then one to four sentences that make sense by
+   themselves, with real dates. Give each one to three tags.
 6. End with how many you saved, and what you left out and why, in two or three lines.
 
-If a tool answers that saving is not allowed, tell the user they can allow it in Risorgi, under Integrations › AI
-permissions, and wait for them.
+If a tool answers that saving is not allowed, tell the user what the answer says, who can allow it and where, and wait for
+them. Do not save it to another library instead.

@@ -1,5 +1,12 @@
 # Changes
 
+## 1.0.2
+
+- What is about you alone goes to your own library, also from an app that saves to your team's. So does what `fill-risorgi`
+  brings over, unless you name another library.
+- When something went to a team's library, the assistant says which team.
+- When a tool says no, the assistant passes on who can allow it, and does not try another library instead.
+
 ## 1.0.1
 
 - What will matter later is saved without asking, and said in one line with a link that opens it.

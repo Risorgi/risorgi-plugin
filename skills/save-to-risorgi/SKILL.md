@@ -56,14 +56,15 @@ Risorgi keeps the day it was saved and the app that saved it, so leave those out
      changed, unless the user wants that very note rewritten.
 5. Give it one to three tags, in words the library already uses (`list_tags`). Name a space only when the user did, or
    when one clearly fits (`list_spaces`).
-6. It goes to the user's own library. Name a team's `library` only when the user says so: everyone in that team will
-   see it.
-7. Tell the user what you saved, in one line, with its `risorgi_link`.
+6. It goes where the user chose for this app: their own library, unless they picked a team's. Everyone in a team reads its
+   library, so what is about the user alone (home, family, money, preferences) goes to `library: "personal"`. Name another
+   library only when the user does.
+7. Tell the user what you saved, in one line, with its `risorgi_link`. If it went to a team's library, name the team.
 
 ## When a tool says no
 
-The user decides what their AI apps may do. If saving is off, do not try again, and bring it up only if they asked you to
-save: they can allow it in Risorgi, under Integrations › AI permissions. The same goes for organizing and the Trash. Do not
-look for a way around it.
+The user decides what their AI apps may do, and in a team's library its admins have a say. If saving is off, do not try
+again, and bring it up only if they asked you to save: the tool's answer says who can allow it, and where. The same goes for
+organizing and the Trash. Do not look for a way around it, such as another library.
 
 Move something to the Trash only when the user asks for it. They can put it back for 30 days.
