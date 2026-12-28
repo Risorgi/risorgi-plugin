@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "risorgi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "One memory for all your AI apps. Look up what you’ve saved in Risorgi, and save new decisions, preferences and links while you work.",
   "author": {
     "name": "Risorgi",
@@ -20,5 +20,12 @@
     "research",
     "bookmarks",
     "mcp"
-  ]
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "risorgi": { "trust": "untrusted" }
+      }
+    }
+  }
 }

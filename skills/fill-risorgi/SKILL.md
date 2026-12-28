@@ -13,8 +13,7 @@ The user wants the memory you have of them to work in all their AI apps.
 1. Collect what you really have: what you remember of the user, and past conversations if you can read them. If you have
    neither, say so and stop. Do not guess, and do not add what you only infer about them.
 2. Keep what will still matter in a year: how they like to work, their projects, their people, decisions and the reasons
-   for them. Leave out what was temporary and what is sensitive, such as health or beliefs. Never include passwords,
-   keys, payment details or identity numbers.
+   for them. Leave out what was temporary. Never include passwords, keys, payment details or identity numbers.
 3. `search` for each subject and skip what is there already.
 4. Show the names of what you mean to save, in short groups, say what you leave out, and ask. Asking for this is not yet a
    yes to the list: save without showing it only if the user said to go ahead without checking.

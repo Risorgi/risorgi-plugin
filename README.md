@@ -11,7 +11,7 @@ It has no code of its own: Risorgi's connection, and three short instructions th
 | Instruction | What the assistant does with it |
 | --- | --- |
 | `look-in-risorgi` | Looks in your Risorgi before answering what depends on you: your projects, preferences, people and past decisions. |
-| `save-to-risorgi` | Saves decisions, preferences, facts and links that will still matter, one clear note for each, without repeating what is there. |
+| `save-to-risorgi` | Saves by itself decisions, preferences, facts and links that will still matter, one clear note for each, without repeating what is there. |
 | `fill-risorgi` | When you ask for it, brings what the assistant already knows about you to Risorgi. |
 
 ## Set it up
@@ -56,6 +56,8 @@ hermes plugins enable risorgi
 hermes mcp login risorgi
 ```
 
+Hermes asks before it uses one of Risorgi's tools. Choose Always for the ones you want without a question.
+
 **Gemini, Grok, Muse, Cursor, opencode, or any other app** that takes a remote MCP server: give it
 `https://www.risorgi.com/mcp` and sign in when it asks. How each app does it is in
 [Risorgi's docs](https://www.risorgi.com/docs#connect).
@@ -71,12 +73,13 @@ hermes mcp login risorgi
 You sign in on Risorgi's own page. The assistant never sees your password.
 
 - **Always:** search and read your library, and the libraries of your teams that let AI apps in.
-- **While its switch is on:** save, organize (which includes editing a note), and move things to the Trash, where you can put
-  them back for 30 days. The three switches are yours, in Risorgi under Integrations › AI permissions. The page where you
-  press Allow shows which are on; for a new account, all three are.
+- **While its switch is on:** save by itself what will matter later, which can include personal things, and tell you; organize
+  (which includes editing a note); and move things to the Trash, where you can put them back for 30 days. The three switches
+  are yours, in Risorgi under Integrations › AI permissions. The page where you press Allow shows which are on; for a new
+  account, all three are.
 - **Never:** delete an item for good, or change your account, your plan or your sign-in.
 
-When an assistant rewrites a note, the words it replaces are not kept. That is why the instructions tell it to ask you first.
+When an assistant rewrites a note, Risorgi keeps the words it replaced for 30 days, and you can put them back.
 
 You can disconnect any app in Risorgi, under Integrations, at any time.
 

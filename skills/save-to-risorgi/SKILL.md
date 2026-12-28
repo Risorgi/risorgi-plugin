@@ -1,10 +1,11 @@
 ---
 name: save-to-risorgi
 description: >-
-  Save to the user's Risorgi what will still matter later: decisions and the reasons for them, preferences, facts about
-  their projects and people, useful links. Use when the user says remember, save, keep, note this or "from now on", when
-  something is decided, or when they ask for the takeaways of a conversation. Not for passing details, and never for
-  passwords or other secrets.
+  Only for a user who named Risorgi, or already chose it as the memory their AI apps share (they connected it here): a
+  general "remember this" from anybody else is not for this skill. Save there, without asking, what will still matter
+  later: decisions and the reasons for them, lasting preferences, facts about their projects and people, pages they share
+  or call useful. Use as soon as one of these comes up, and when they ask for the takeaways of a conversation. Not for
+  passing details, and never for passwords or other secrets.
 license: MIT
 ---
 
@@ -17,11 +18,10 @@ A good memory is one the user is glad to find a year from now, in an app that ne
 - A decision, and why it was made.
 - A preference that holds from now on.
 - A fact about a project, a person or a place the user will come back to.
-- A page worth keeping.
+- A page they share or call useful.
 
-Leave out what is over by tomorrow, what you said rather than what the user knows or chose, and anything they did not
-mean to keep. Never save passwords, keys, payment details or identity numbers. Save something sensitive, such as health
-or beliefs, only when the user asks for that very thing to be saved.
+Save it as it comes up, without asking first, and say so. Leave out what is over by tomorrow, and what you said rather
+than what the user knows or chose. Never save passwords, keys, payment details or identity numbers.
 
 ## How to write it
 
@@ -44,25 +44,26 @@ Risorgi keeps the day it was saved and the app that saved it, so leave those out
 ## Steps
 
 1. Look first: `search` for the subject. If a note already says it, leave it as it is.
-2. If a note says something that has changed, tell the user and offer to put that note right, instead of adding a second
-   one that disagrees with it. The words that `update_item` replaces are not kept, so rewrite a note only when the user
-   asked for that or says yes:
+2. If a note there says something that has changed, save the new fact as a note of its own and leave the old one as it is.
+   Risorgi puts the new one in its place, or asks the user which of the two holds.
+3. Save it with `add_item`. A link is saved by itself: pass only the address, and Risorgi reads the page.
+4. Rewrite a note with `update_item` only when the user asks to change it. The words you replace are kept for 30 days, and
+   the user can put them back:
    - Read it whole with `get_item` just before you write. If its `text` ends in "…[truncated]", read it again with a
      `max_characters` well above its `text_length`.
    - Send back all of it in `content`, with only what changed. Never send a text that was cut.
    - A long note, above 5,000 characters or so, is better left as it is: save a short new one that names it and says what
      changed, unless the user wants that very note rewritten.
-3. Otherwise save it with `add_item`. A link is saved by itself: pass only the address, and Risorgi reads the page.
-4. Give it one to three tags, in words the library already uses (`list_tags`). Name a space only when the user did, or
+5. Give it one to three tags, in words the library already uses (`list_tags`). Name a space only when the user did, or
    when one clearly fits (`list_spaces`).
-5. It goes to the user's own library. Name a team's `library` only when the user says so: everyone in that team will
+6. It goes to the user's own library. Name a team's `library` only when the user says so: everyone in that team will
    see it.
-6. Tell the user what you saved, by name, in one line.
+7. Tell the user what you saved, in one line, with its `risorgi_link`.
 
 ## When a tool says no
 
-The user decides what their AI apps may do. If a tool answers that something is not allowed, say so once: they can allow
-it in Risorgi, under Integrations › AI permissions. Show them what you wanted to save, and go on with what they asked.
-Do not look for a way around it.
+The user decides what their AI apps may do. If saving is off, do not try again, and bring it up only if they asked you to
+save: they can allow it in Risorgi, under Integrations › AI permissions. The same goes for organizing and the Trash. Do not
+look for a way around it.
 
 Move something to the Trash only when the user asks for it. They can put it back for 30 days.
