@@ -20,7 +20,7 @@
     "research",
     "bookmarks"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.risorgi.com/docs/ai-apps",
   "supportUrl": "https://www.risorgi.com/docs#help",
   "privacyPolicyUrl": "https://www.risorgi.com/privacy",
