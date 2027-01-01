@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "risorgi": {
+      "type": "http",
       "url": "https://www.risorgi.com/mcp"
     }
   }

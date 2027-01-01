@@ -1,14 +1,14 @@
 {
   "name": "risorgi",
   "displayName": "Risorgi",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "One memory for all your AI apps. Look up what you’ve saved in Risorgi, and save new decisions, preferences and links while you work.",
   "author": {
     "name": "Risorgi",
     "email": "hey@risorgi.com",
     "url": "https://www.risorgi.com"
   },
-  "homepage": "https://www.risorgi.com/docs/ai-apps",
+  "homepage": "https://www.risorgi.com",
   "repository": "https://github.com/Risorgi/risorgi-plugin",
   "license": "MIT",
   "keywords": [
@@ -18,18 +18,11 @@
     "context",
     "second-brain",
     "research",
-    "bookmarks",
-    "mcp"
+    "bookmarks"
   ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://www.risorgi.com/docs/ai-apps",
   "supportUrl": "https://www.risorgi.com/docs#help",
   "privacyPolicyUrl": "https://www.risorgi.com/privacy",
-  "termsOfServiceUrl": "https://www.risorgi.com/terms",
-  "mcpServers": {
-    "risorgi": {
-      "type": "http",
-      "url": "https://www.risorgi.com/mcp"
-    }
-  }
+  "termsOfServiceUrl": "https://www.risorgi.com/terms"
 }
